@@ -1,0 +1,212 @@
+[
+  {
+    "question": "How often should belt tension be inspected?",
+    "chunks": [
+      {
+        "text": "Conveyor Belt Maintenance (sample document)\n\nInspect belt tension and belt alignment every week.\nCheck rollers and bearings for unusual noise every week.\nLubricate bearings once a month.\nReplace the belt if it has cracks, frayed edges or torn joints.",
+        "source": "conveyor_maintenance.txt",
+        "similarity": 0.663
+      },
+      {
+        "text": "Daily: walk around the conveyor and listen for unusual noise.\nWeekly: inspect belt tension, belt alignment, rollers and bearings.\nMonthly: lubricate bearings and check mounting bolts.\nYearly: perform a full inspection of the motor and electrical wiring.",
+        "source": "preventive_schedule.txt",
+        "similarity": 0.56
+      },
+      {
+        "text": "Conveyor Operating Procedure (sample document)\n\nBefore starting: check that guards are fitted and the belt is clear.\nStart the conveyor empty, then add material gradually.\nDo not exceed the rated load.\nIn an emergency, press the emergency stop button and inform the supervisor.",
+        "source": "operating_procedure.txt",
+        "similarity": 0.478
+      }
+    ],
+    "answer": "Every week. conveyor_maintenance.txt"
+  },
+  {
+    "question": "Why is my conveyor vibrating?",
+    "chunks": [
+      {
+        "text": "Troubleshooting Guide (sample document)\n\nConveyor vibration: check for loose mounting bolts, misaligned rollers, worn bearings and incorrect belt tension.\n\nBelt drifting to one side: check roller alignment and whether material is loaded off centre.",
+        "source": "troubleshooting.txt",
+        "similarity": 0.737
+      },
+      {
+        "text": "Conveyor Belt Maintenance (sample document)\n\nInspect belt tension and belt alignment every week.\nCheck rollers and bearings for unusual noise every week.\nLubricate bearings once a month.\nReplace the belt if it has cracks, frayed edges or torn joints.",
+        "source": "conveyor_maintenance.txt",
+        "similarity": 0.513
+      },
+      {
+        "text": "Conveyor Operating Procedure (sample document)\n\nBefore starting: check that guards are fitted and the belt is clear.\nStart the conveyor empty, then add material gradually.\nDo not exceed the rated load.\nIn an emergency, press the emergency stop button and inform the supervisor.",
+        "source": "operating_procedure.txt",
+        "similarity": 0.488
+      }
+    ],
+    "answer": "**troubleshooting.txt**  \nYour conveyor is vibrating because of one or more of the following: loose mounting bolts, misaligned rollers, worn bearings, or incorrect belt tension."
+  },
+  {
+    "question": "What should I do before a repair?",
+    "chunks": [
+      {
+        "text": "Before any repair, stop the machine, isolate the power supply and apply lockout/tagout.\nWait for all moving parts to stop completely.\nWear gloves, safety shoes and eye protection.\nIf you smell burning, stop the machine and inform the electrical supervisor. Do not restart it until inspected.",
+        "source": "safety_instructions.txt",
+        "similarity": 0.539
+      },
+      {
+        "text": "Conveyor Belt Maintenance (sample document)\n\nInspect belt tension and belt alignment every week.\nCheck rollers and bearings for unusual noise every week.\nLubricate bearings once a month.\nReplace the belt if it has cracks, frayed edges or torn joints.",
+        "source": "conveyor_maintenance.txt",
+        "similarity": 0.348
+      },
+      {
+        "text": "Daily: walk around the conveyor and listen for unusual noise.\nWeekly: inspect belt tension, belt alignment, rollers and bearings.\nMonthly: lubricate bearings and check mounting bolts.\nYearly: perform a full inspection of the motor and electrical wiring.",
+        "source": "preventive_schedule.txt",
+        "similarity": 0.326
+      }
+    ],
+    "answer": "Before starting a repair, you should:\n\n1. Stop the machine.  \n2. Isolate the power supply and apply lockout/tagout.  \n3. Wait until all moving parts have stopped completely.  \n4. Wear gloves, safety shoes, and eye protection.  \n5. If you smell burning, stop the machine, inform the electrical supervisor, and do not restart it until it has been inspected.  \n\n**Source:** safety_instructions.txt"
+  },
+  {
+    "question": "The belt is drifting to one side. What should I check?",
+    "chunks": [
+      {
+        "text": "Troubleshooting Guide (sample document)\n\nConveyor vibration: check for loose mounting bolts, misaligned rollers, worn bearings and incorrect belt tension.\n\nBelt drifting to one side: check roller alignment and whether material is loaded off centre.",
+        "source": "troubleshooting.txt",
+        "similarity": 0.639
+      },
+      {
+        "text": "Conveyor Belt Maintenance (sample document)\n\nInspect belt tension and belt alignment every week.\nCheck rollers and bearings for unusual noise every week.\nLubricate bearings once a month.\nReplace the belt if it has cracks, frayed edges or torn joints.",
+        "source": "conveyor_maintenance.txt",
+        "similarity": 0.58
+      },
+      {
+        "text": "Daily: walk around the conveyor and listen for unusual noise.\nWeekly: inspect belt tension, belt alignment, rollers and bearings.\nMonthly: lubricate bearings and check mounting bolts.\nYearly: perform a full inspection of the motor and electrical wiring.",
+        "source": "preventive_schedule.txt",
+        "similarity": 0.462
+      }
+    ],
+    "answer": "[troubleshooting.txt]  \nCheck the roller alignment and whether the material is loaded off\u2011centre."
+  },
+  {
+    "question": "What causes a motor to overheat?",
+    "chunks": [
+      {
+        "text": "Motor overheating: check for overload, blocked cooling vents and abnormal supply voltage.",
+        "source": "troubleshooting.txt",
+        "similarity": 0.708
+      },
+      {
+        "text": "Daily: walk around the conveyor and listen for unusual noise.\nWeekly: inspect belt tension, belt alignment, rollers and bearings.\nMonthly: lubricate bearings and check mounting bolts.\nYearly: perform a full inspection of the motor and electrical wiring.",
+        "source": "preventive_schedule.txt",
+        "similarity": 0.299
+      },
+      {
+        "text": "Before any repair, stop the machine, isolate the power supply and apply lockout/tagout.\nWait for all moving parts to stop completely.\nWear gloves, safety shoes and eye protection.\nIf you smell burning, stop the machine and inform the electrical supervisor. Do not restart it until inspected.",
+        "source": "safety_instructions.txt",
+        "similarity": 0.292
+      }
+    ],
+    "answer": "troubleshooting.txt\n\nMotor overheating can be caused by overload, blocked cooling vents, or abnormal supply voltage."
+  },
+  {
+    "question": "What should I do if I smell burning?",
+    "chunks": [
+      {
+        "text": "Before any repair, stop the machine, isolate the power supply and apply lockout/tagout.\nWait for all moving parts to stop completely.\nWear gloves, safety shoes and eye protection.\nIf you smell burning, stop the machine and inform the electrical supervisor. Do not restart it until inspected.",
+        "source": "safety_instructions.txt",
+        "similarity": 0.462
+      },
+      {
+        "text": "Motor overheating: check for overload, blocked cooling vents and abnormal supply voltage.",
+        "source": "troubleshooting.txt",
+        "similarity": 0.225
+      },
+      {
+        "text": "Daily: walk around the conveyor and listen for unusual noise.\nWeekly: inspect belt tension, belt alignment, rollers and bearings.\nMonthly: lubricate bearings and check mounting bolts.\nYearly: perform a full inspection of the motor and electrical wiring.",
+        "source": "preventive_schedule.txt",
+        "similarity": 0.16
+      }
+    ],
+    "answer": "If you smell burning, stop the machine and inform the electrical supervisor. Do not restart it until it has been inspected.  \n*Source: safety_instructions.txt*"
+  },
+  {
+    "question": "When should the belt be replaced?",
+    "chunks": [
+      {
+        "text": "Conveyor Belt Maintenance (sample document)\n\nInspect belt tension and belt alignment every week.\nCheck rollers and bearings for unusual noise every week.\nLubricate bearings once a month.\nReplace the belt if it has cracks, frayed edges or torn joints.",
+        "source": "conveyor_maintenance.txt",
+        "similarity": 0.615
+      },
+      {
+        "text": "Daily: walk around the conveyor and listen for unusual noise.\nWeekly: inspect belt tension, belt alignment, rollers and bearings.\nMonthly: lubricate bearings and check mounting bolts.\nYearly: perform a full inspection of the motor and electrical wiring.",
+        "source": "preventive_schedule.txt",
+        "similarity": 0.437
+      },
+      {
+        "text": "Conveyor Operating Procedure (sample document)\n\nBefore starting: check that guards are fitted and the belt is clear.\nStart the conveyor empty, then add material gradually.\nDo not exceed the rated load.\nIn an emergency, press the emergency stop button and inform the supervisor.",
+        "source": "operating_procedure.txt",
+        "similarity": 0.43
+      }
+    ],
+    "answer": "Replace the belt if it has cracks, frayed edges or torn joints.  \nSource: conveyor_maintenance.txt"
+  },
+  {
+    "question": "How often are bearings lubricated?",
+    "chunks": [
+      {
+        "text": "Daily: walk around the conveyor and listen for unusual noise.\nWeekly: inspect belt tension, belt alignment, rollers and bearings.\nMonthly: lubricate bearings and check mounting bolts.\nYearly: perform a full inspection of the motor and electrical wiring.",
+        "source": "preventive_schedule.txt",
+        "similarity": 0.48
+      },
+      {
+        "text": "Conveyor Belt Maintenance (sample document)\n\nInspect belt tension and belt alignment every week.\nCheck rollers and bearings for unusual noise every week.\nLubricate bearings once a month.\nReplace the belt if it has cracks, frayed edges or torn joints.",
+        "source": "conveyor_maintenance.txt",
+        "similarity": 0.434
+      },
+      {
+        "text": "Preventive Maintenance Schedule (sample document)",
+        "source": "preventive_schedule.txt",
+        "similarity": 0.196
+      }
+    ],
+    "answer": "Monthly (preventive_schedule.txt)"
+  },
+  {
+    "question": "How do I calibrate a pressure sensor?",
+    "chunks": [
+      {
+        "text": "Daily: walk around the conveyor and listen for unusual noise.\nWeekly: inspect belt tension, belt alignment, rollers and bearings.\nMonthly: lubricate bearings and check mounting bolts.\nYearly: perform a full inspection of the motor and electrical wiring.",
+        "source": "preventive_schedule.txt",
+        "similarity": 0.226
+      },
+      {
+        "text": "Troubleshooting Guide (sample document)\n\nConveyor vibration: check for loose mounting bolts, misaligned rollers, worn bearings and incorrect belt tension.\n\nBelt drifting to one side: check roller alignment and whether material is loaded off centre.",
+        "source": "troubleshooting.txt",
+        "similarity": 0.208
+      },
+      {
+        "text": "Conveyor Operating Procedure (sample document)\n\nBefore starting: check that guards are fitted and the belt is clear.\nStart the conveyor empty, then add material gradually.\nDo not exceed the rated load.\nIn an emergency, press the emergency stop button and inform the supervisor.",
+        "source": "operating_procedure.txt",
+        "similarity": 0.195
+      }
+    ],
+    "answer": "The knowledge base does not contain enough information to answer this."
+  },
+  {
+    "question": "Who invented the telephone?",
+    "chunks": [
+      {
+        "text": "Safety Instructions (sample document)",
+        "source": "safety_instructions.txt",
+        "similarity": 0.087
+      },
+      {
+        "text": "Daily: walk around the conveyor and listen for unusual noise.\nWeekly: inspect belt tension, belt alignment, rollers and bearings.\nMonthly: lubricate bearings and check mounting bolts.\nYearly: perform a full inspection of the motor and electrical wiring.",
+        "source": "preventive_schedule.txt",
+        "similarity": 0.034
+      },
+      {
+        "text": "Conveyor Operating Procedure (sample document)\n\nBefore starting: check that guards are fitted and the belt is clear.\nStart the conveyor empty, then add material gradually.\nDo not exceed the rated load.\nIn an emergency, press the emergency stop button and inform the supervisor.",
+        "source": "operating_procedure.txt",
+        "similarity": 0.018
+      }
+    ],
+    "answer": "The knowledge base does not contain enough information to answer this."
+  }
+]

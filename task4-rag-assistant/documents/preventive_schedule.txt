@@ -1,0 +1,6 @@
+Preventive Maintenance Schedule (sample document)
+
+Daily: walk around the conveyor and listen for unusual noise.
+Weekly: inspect belt tension, belt alignment, rollers and bearings.
+Monthly: lubricate bearings and check mounting bolts.
+Yearly: perform a full inspection of the motor and electrical wiring.

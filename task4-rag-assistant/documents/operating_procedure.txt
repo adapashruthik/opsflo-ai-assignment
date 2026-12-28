@@ -1,0 +1,6 @@
+Conveyor Operating Procedure (sample document)
+
+Before starting: check that guards are fitted and the belt is clear.
+Start the conveyor empty, then add material gradually.
+Do not exceed the rated load.
+In an emergency, press the emergency stop button and inform the supervisor.

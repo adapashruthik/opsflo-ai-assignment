@@ -1,0 +1,6 @@
+Safety Instructions (sample document)
+
+Before any repair, stop the machine, isolate the power supply and apply lockout/tagout.
+Wait for all moving parts to stop completely.
+Wear gloves, safety shoes and eye protection.
+If you smell burning, stop the machine and inform the electrical supervisor. Do not restart it until inspected.

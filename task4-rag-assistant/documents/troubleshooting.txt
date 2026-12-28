@@ -1,0 +1,7 @@
+Troubleshooting Guide (sample document)
+
+Conveyor vibration: check for loose mounting bolts, misaligned rollers, worn bearings and incorrect belt tension.
+
+Belt drifting to one side: check roller alignment and whether material is loaded off centre.
+
+Motor overheating: check for overload, blocked cooling vents and abnormal supply voltage.

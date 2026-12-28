@@ -1,0 +1,6 @@
+chromadb
+langchain-text-splitters
+openai
+python-dotenv
+pytest
+tokenizers<1
